@@ -3,9 +3,16 @@
   "name": "Learn Later",
   "version": "1.0",
   "description": "Save words to learn later",
-  "permissions": ["storage"],
+  "permissions": ["storage", "contextMenus", "notifications"],
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
   },
   "content_scripts": [
     {
